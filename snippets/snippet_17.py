@@ -1,0 +1,1 @@
+dspy.configure_cache(enable_disk_cache=False, enable_memory_cache=True)
